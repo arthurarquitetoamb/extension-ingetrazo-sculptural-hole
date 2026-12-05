@@ -1,8 +1,8 @@
-# Sculptural Hole
+# Sculptural hole
 
 **Turn a simple planar profile into a sculpted opening or recess — complete with finished edges — in one operation.**
 
-Sculptural Hole is an IngeTrazo plugin for converting circles, rectangles, and other planar profiles into through-openings, windows, niches, and blind recesses. Instead of manually building and positioning a cutting solid, select a profile and a target solid, choose the edge treatment, and let the plugin create the sculptural cut.
+Sculptural hole is an IngeTrazo plugin for converting circles, rectangles, and other planar profiles into through-openings, windows, niches, and blind recesses. Instead of manually building and positioning a cutting solid, select a profile and a target solid, choose the edge treatment, and let the plugin create the sculptural cut.
 
 <img width="946" height="621" alt="View" src="https://github.com/user-attachments/assets/f6c76bde-e249-4584-9494-01f80118ade1" />
 
@@ -27,7 +27,7 @@ Tested with **IngeTrazo 0.6.4.2**.
 
 1. Copy `sculptural_hole.py` into the IngeTrazo plugins directory.
 2. Restart IngeTrazo or reload the plugin if your installation supports plugin reloading.
-3. Open **Sculptural Hole…** from the Plugins menu. The plugin adds a dockable control panel.
+3. Open **Sculptural hole…** from the Plugins menu. The plugin adds a dockable control panel.
 
 On Windows, the plugins directory is normally:
 
@@ -41,11 +41,11 @@ No separate cutter model or additional asset is required.
 
 1. Draw a planar face that describes the outline of the opening or recess. A circle or rectangle is a good starting point.
 2. Select the profile face and **exactly one target solid group**. Multiple profile faces may be selected, but there must still be only one target group.
-3. Open **Sculptural Hole…**.
+3. Open **Sculptural hole…**.
 4. Choose the projection **Direction**: `X`, `Y`, `Z`, or `Selected Line`.
 5. Set **Bevel height** and choose a **Bevel mode**.
 6. Configure the edge finish and decide whether the cut should pass through both ends.
-7. Click **Create Sculptural Hole**.
+7. Click **Create Sculptural hole**.
 
 The plugin projects the profile into a closed cutting solid and performs the Boolean subtraction for you.
 
@@ -197,7 +197,7 @@ Use **Arc** at the top and **Chamfer** at the base. Each side retains its own ra
 
 ## License
 
-**SPDX-License-Identifier: GPL-3.0-or-later**
+**License-Identifier: GPL-3.0-or-later**
 
 Sculptural Hole is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version**.
 
